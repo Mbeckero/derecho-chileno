@@ -1,0 +1,8 @@
+{
+  "name": "derecho-chileno",
+  "version": "1.0.0",
+  "description": "Plugin legal completo para derecho chileno. Revisión de contratos y escrituras bajo Código Civil, análisis de permisos municipales (LGUC, Ordenanza General), búsqueda de normativa y jurisprudencia vigente, revisión de inscripciones CBR y títulos de dominio, y evaluación de riesgos legales. Diseñado para abogados, arquitectos, notarios, y cualquier profesional que trabaje con derecho inmobiliario, urbanístico y civil chileno.",
+  "author": {
+    "name": "Matias — Nexados"
+  }
+}

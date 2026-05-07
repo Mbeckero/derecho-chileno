@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+      "description": "Acceso al sistema de archivos local para leer contratos, escrituras y documentos legales"
+    },
+    "google-drive": {
+      "description": "Opcional: Google Drive para documentos legales en la nube"
+    },
+    "notion": {
+      "description": "Opcional: Notion para gestión de casos y seguimiento de trámites"
+    },
+    "slack": {
+      "description": "Opcional: Slack para coordinación con equipos legales"
+    }
+  }
+}
